@@ -1,0 +1,57 @@
+[
+  {
+    "locale": "de-DE",
+    "card": {
+      "title": "Governikus-beglaubigter OpenPGP-Schlüssel",
+      "issuedBy": "",
+      "backgroundColor": "#5F29EF",
+      "textColor": "#FFFFFF",
+      "description": "Bestätigt, dass der OpenPGP-Schlüssel von Governikus per Online-Ausweisfunktion auf den angegebenen Namen beglaubigt wurde.",
+      "logo": {
+        "uri": "https://raw.githubusercontent.com/ManuelB/deltachat-android/ab9c369484bf4996345a9f62bdf6e8e705064664/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+        "description": "eid.chat"
+      }
+    },
+    "consent": {
+      "title": "Nachweis für Ihren OpenPGP-Schlüssel hinzufügen?",
+      "instructions": "Dieser Nachweis verknüpft Ihren Namen mit dem Fingerabdruck Ihres von Governikus beglaubigten OpenPGP-Schlüssels."
+    },
+    "claims": [
+      {
+        "claim": "vc.credentialSubject.name",
+        "label": "Name (per Online-Ausweis geprüft)",
+        "type": "String"
+      },
+      {
+        "claim": "vc.credentialSubject.email",
+        "label": "E-Mail (aus der User-ID, ungeprüft)",
+        "type": "String"
+      },
+      {
+        "claim": "vc.credentialSubject.pgpFingerprint",
+        "label": "OpenPGP-Fingerabdruck",
+        "type": "String"
+      },
+      {
+        "claim": "vc.credentialSubject.pgpKeyAlgorithm",
+        "label": "Schlüsselalgorithmus",
+        "type": "String"
+      },
+      {
+        "claim": "vc.credentialSubject.pgpKeyCreated",
+        "label": "Schlüssel erstellt am",
+        "type": "String"
+      },
+      {
+        "claim": "vc.credentialSubject.governikusCertifiedAt",
+        "label": "Von Governikus beglaubigt am",
+        "type": "String"
+      },
+      {
+        "claim": "vc.credentialSubject.governikusSignerFingerprint",
+        "label": "Governikus-Schlüssel",
+        "type": "String"
+      }
+    ]
+  }
+]

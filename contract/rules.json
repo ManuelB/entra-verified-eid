@@ -1,0 +1,22 @@
+{
+  "attestations": {
+    "idTokenHints": [
+      {
+        "mapping": [
+          { "outputClaim": "name", "inputClaim": "name", "required": true, "indexed": false },
+          { "outputClaim": "email", "inputClaim": "email", "required": false, "indexed": false },
+          { "outputClaim": "pgpFingerprint", "inputClaim": "pgp_fingerprint", "required": true, "indexed": true },
+          { "outputClaim": "pgpKeyAlgorithm", "inputClaim": "pgp_key_algorithm", "required": true, "indexed": false },
+          { "outputClaim": "pgpKeyCreated", "inputClaim": "pgp_key_created", "required": true, "indexed": false },
+          { "outputClaim": "governikusCertifiedAt", "inputClaim": "governikus_certified_at", "required": true, "indexed": false },
+          { "outputClaim": "governikusSignerFingerprint", "inputClaim": "governikus_signer_fingerprint", "required": true, "indexed": false }
+        ],
+        "required": true
+      }
+    ]
+  },
+  "validityInterval": 15552000,
+  "vc": {
+    "type": [ "GovernikusVerifiedPgpKey" ]
+  }
+}

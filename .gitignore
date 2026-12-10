@@ -1,0 +1,4 @@
+# Enthält das Client-Secret der App-Registrierung
+config.local.json
+# Ausstellungsseiten (QR-Code) und Besitznachweise
+out/
